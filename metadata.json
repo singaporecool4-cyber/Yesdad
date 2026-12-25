@@ -1,0 +1,5 @@
+{
+  "name": "Streambert",
+  "description": "Discover and stream movies, TV shows, and anime with TMDB metadata, watchlist management, watch history, and multiple streaming sources.",
+  "requestFramePermissions": []
+}
